@@ -47,7 +47,7 @@ pip3 instal selenium
 
 ```
 ------------------------------------------------------------------------------------------------
-DETALLE DEL PROCESO: El proceso de Scraping de los dos Web Sites mencionados consta de scripts que se ejecutan de forma separada, generando un dataset parcial relativo al proveedor y al momento de la ejecución. 
+DETALLE DEL PROCESO: El proceso de Scraping de los dos Web Sites mencionados consta de scripts que se ejecutan de forma separada, generando un dataset parcial relativo al proveedor y al momento de la ejecución. Adicionalmente crea una carpeta de _image _en la directorio actual donde se almacenan las imágenes correspondientes a los productos organizados en sub-carpetas por categoría.
 Opcionalmente, se puede ejecutar el script _dataset_join.py_ para la unificación de csv.
 
 Para PC COMPONENTES - En src-Python:
@@ -118,7 +118,7 @@ pip3 instal selenium
 
 ```
 ------------------------------------------------------------------------------------------------
-PROCESS DETAIL: Web Scraping process of the 2 mentioned Web Sites has to be launched by running each script independently. Every script will generated a csv file corresponding to the dataSet generated for that particular company and timeStamp.  
+PROCESS DETAIL: Web Scraping process of the 2 mentioned Web Sites has to be launched by running each script independently. Every script will generated a csv file corresponding to the dataSet generated for that particular company and timeStamp.  Aditionally,, creates an image folder with all product images downloaded organized in categories sub-folders.
 Optionally, you can run _dataset_join.py_ script in order to get a single and comprehensive dataSet file.
 
 For PC COMPONENTES - In src-Python:
