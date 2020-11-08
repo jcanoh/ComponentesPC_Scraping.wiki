@@ -67,7 +67,7 @@ python webScrapingPcBox.py
 ```
 Respecto al fichero _properties.config_, solo aplica para PC BOX. 
 Contiene comentarios de las variables utilizadas.
-Destacamos las 2 siguientes:
+Destacamos las siguientes:
 * companyUrl: Lista de páginas sobre las que hacer Web Scraping.
 * category: Lista de categorías asociadas a companyUrl.
 * csvName: Nombre del dataset parcial que se generará para una ejecución particular.
@@ -75,5 +75,71 @@ Destacamos las 2 siguientes:
 
 
 ## English
+
+## Description
+This project corresponds to Assignment 1 related to WEB SCRAPING in "Data Tipology" subject which is part od Data Science Master in "Universitat Oberta de Catalunya (UOC)" university.
+Web Scraping techniques are applied in Python in order to generate a dataSet (csv format) as a result of collecting PC Parts products that can be found in these providers Web Sites:
+* 	PC Componentes (https://www.pccomponentes.com/)
+* 	PC Box (https://www.pcbox.com/)
+
+Categories that are considered are (in Spanish):
+* 	Placas Base.
+* 	Procesadores
+* 	Memorias RAM
+* 	Discos (duros y SSD)
+* 	Torres (Cajas)
+* 	Tarjetas gráficas
+* 	Tarjetas de sonido
+* 	Fuentes de alimentación
+
+
+## Team members
+Team members are Javier López Calderón & José M Cano Hernández.
+
+## Folders & Files - Content
+* 	dataSet Folder that contains dataSet file (**dataset.csv** in csv format). It comprises of a unified version of some parcial dataSets generated per each Site after running scripts.
+* 	src-Python has the following Python source files:
+>         scrap_pcc.py: Performs scraping of Web site _PC Componentes_.
+>         webScrapingPcBox.py: Performs scraping of Web site _PC Box_.
+>         properties.config: Configuration file used only by script webScrapingPcBox.
+>         dataset_join.py: Join all partial datasets in one dataSet dataSet.csv as mentioned.
+* 	src-Notebook has same files as previous folders but in Notebook format to be run by Anaconda tool:
+>         scrap_pcc.ipynb: Performs scraping of Web site _PC Componentes_.
+>         webScrapingPcBox.ipynb: Performs scraping of Web site _PC Box_.
+>         properties.config: Configuration file used only by script webScrapingPcBox
+>         dataset_join.ipynb: Join all partial datasets in one dataSet dataSet.csv as mentioned.
+
+To be able to run the scripts, please do not forget to install the following:
+```
+pip3 install requests 
+pip3 install beautifulsoup
+pip install pandas
+pip3 instal selenium
+
+```
+------------------------------------------------------------------------------------------------
+PROCESS DETAIL: Web Scraping process of the 2 mentioned Web Sites has to be launched by running each script independently. Every script will generated a csv file corresponding to the dataSet generated for that particular company and timeStamp.  
+Optionally, you can run _dataset_join.py_ script in order to get a single and comprehensive dataSet file.
+
+For PC COMPONENTES - In src-Python:
+Run the following script:
+```
+python scrap_pcc.py
+```
+------------------------------------------------------------------------------------------------
+
+For PC BOX - In src-Python:
+_webScrapingPcBox.py_
+_properties.config_
+
+Run the following script:
+```
+python webScrapingPcBox.py
+```
+Regarding _properties.config_ file, it just applies for PC BOX target.
+It has configuration variables. We point out the following:
+* companyUrl: List of web pages on which Web Scraping process will work.
+* category: List de categories associated to companyUrl.
+* csvName: Name of partial dataset that will be generated per execution.
 
 
