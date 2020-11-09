@@ -5,6 +5,9 @@
 
 ## Descripción
 Este proyecto corresponde a la Práctica 1 de WEB SCRAPING de la asignatura "_Tipología y ciclo de vida de los datos_" del máster de "_Ciencia de datos_" de la Universitat Oberta de Catalunya (UOC). 
+
+Enlace al Github de Javier López: https://github.com/jlcdev/components_pc_scrap
+
 Aplica técnicas de WEB SCRAPING en Python para generar un dataSet (en formato csv) como resultado de extraer productos relativos a Componentes de PC que se pueden obtener de los siguientes proveedores:
 * 	PC Componentes (https://www.pccomponentes.com/)
 * 	PC Box (https://www.pcbox.com/)
@@ -86,6 +89,9 @@ Destacamos las siguientes:
 
 ## Description
 This project corresponds to Assignment 1 related to WEB SCRAPING in "Data Tipology" subject which is part od Data Science Master in "Universitat Oberta de Catalunya (UOC)" university.
+
+Link to Javier López repository: https://github.com/jlcdev/components_pc_scrap
+
 Web Scraping techniques are applied in Python in order to generate a dataSet (csv format) as a result of collecting PC Parts products that can be found in these providers Web Sites:
 * 	PC Componentes (https://www.pccomponentes.com/)
 * 	PC Box (https://www.pcbox.com/)
