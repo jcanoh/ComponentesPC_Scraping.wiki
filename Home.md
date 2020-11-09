@@ -1,4 +1,4 @@
-# **# PRÁCTICAS WEB SCRAPING - COMPONENTES DE PC**
+# **PRÁCTICAS WEB SCRAPING - COMPONENTES DE PC**
 # ComponentesPC_Scraper
 
 ## Español
@@ -24,19 +24,19 @@ Las categorías que se consideran son:
 Los miembros del equipo son Javier López Calderón y José M Cano Hernández.
 
 ## Carpetas y Ficheros - Contenido
-A nivel de carpetas y ficheros destacamos:
-* 	Carpeta dataSet contiene el dataSet (**fichero dataset.csv** en formato csv) unificado que se han generado con la ejecución del Scraping.
-* 	PDF contiene un documento con la descipción del proyecto.
-* 	src-Python contiene los ficheros fuente en Python:
->         scrap_pcc.py: Realiza el scraping de _PC Componentes_.
->         webScrapingPcBox.py: Realiza el scraping de _PC Box_.
+La estructura de directorios y ficheros es:
+* 	Carpeta dataSet - contiene el fichero CSV con el dataset de los componentes de ordenador (**fichero dataset.csv**) obtenido de la unificación de la información obtenida de las tiendas PcComponentes y PcBox.
+* 	PDF contiene un documento con la descripción del proyecto.
+* 	src-Python - contiene los ficheros fuente en Python empleados para realizar los diversos procesos de webscraping:
+>         scrap_pcc.py: Realiza el scraping de la tienda _PC Componentes_ empleando Selenium y BeautifulSoup.
+>         webScrapingPcBox.py: Realiza el scraping de la tienda _PC Box_.
 >         properties.config: Fichero de configuración solamente utilizado por script webScrapingPcBox.py.
->         dataset_join.py: unifica los ficheros csv generados por ambos scripts para conseguir el dataSet.csv mencionado.
-* 	src-Notebook contiene los mismos ficheros que carpeta anterior pero en Python Note book para ser ejecutado con la herramienta Anaconda:
->         scrap_pcc.ipynb: Realiza el scraping de _PC Componentes_.
->         webScrapingPcBox.ipynb: Realiza el scraping de _PC Box_.
+>         dataset_join.py: unifica los ficheros csv generados por ambos scripts para conseguir el **dataset.csv** final antes mencionado.
+* 	src-Notebook contiene los mismos ficheros que carpeta anterior pero en formato Python Notebook para ser ejecutado con la herramienta Jupiter Notebook o Jupyter Lab:
+>         scrap_pcc.ipynb: **Versión notebook** para realizar el scraping de _PC Componentes_.
+>         webScrapingPcBox.ipynb: **Versión notebook** para realizar el scraping de _PC Box_.
 >         properties.config: Fichero de configuración solamente utilizado por script webScrapingPcBox.ipynb.
->         dataset_join.ipynb: unifica los ficheros csv generados por ambos scripts para conseguir el dataSet.csv mencionado.
+>         dataset_join.ipynb: **Versión notebook** para unificar los ficheros csv generados por ambos scripts para conseguir el dataSet.csv mencionado.
 
 Para ejecutar el script es necesario instalar los siguientes módulos:
 ```
