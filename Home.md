@@ -104,12 +104,12 @@ Team members are Javier López Calderón & José M Cano Hernández.
 >         properties.config: Configuration file used only by script webScrapingPcBox.
 >         dataset_join.py: Join all partial datasets in one dataSet dataSet.csv as mentioned.
 * 	src-Notebook has same files as previous folders but in Notebook format to be run by Anaconda tool:
->         scrap_pcc.ipynb: Performs scraping of Web site _PC Componentes_.
->         webScrapingPcBox.ipynb: Performs scraping of Web site _PC Box_.
+>         scrap_pcc.ipynb: **Notebook version** Performs scraping of Web site _PC Componentes_.
+>         webScrapingPcBox.ipynb: **Notebook version** Performs scraping of Web site _PC Box_.
 >         properties.config: Configuration file used only by script webScrapingPcBox
->         dataset_join.ipynb: Join all partial datasets in one dataSet dataSet.csv as mentioned.
+>         dataset_join.ipynb: **Notebook version** Join all partial datasets in one dataSet dataSet.csv as mentioned.
 
-To be able to run the scripts, please do not forget to install the following:
+To be able to run the scripts, please don't forget to install the following:
 ```
 pip3 install requests 
 pip3 install beautifulsoup
