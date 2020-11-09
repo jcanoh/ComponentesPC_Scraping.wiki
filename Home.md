@@ -52,8 +52,17 @@ Opcionalmente, se puede ejecutar el script _dataset_join.py_ para la unificació
 
 Para PC COMPONENTES - En src-Python:
 El script se debe ejecutar de la siguiente manera:
+
+_# sleep_time_url - Sets the process timeout when the URL changes._
+
+_# num_scrap_chunk - Size of chunks to work._
+
+_# products_init - Starting point to start scraping products._
+
+_# name_dataset - Name for csv file._
+
 ```
-python scrap_pcc.py
+python scrap_pcc.py --sleep_time_url 0.25  --num_scrap_chunk 500 --products_init 0  --name_dataset dataset_pccomponentes.csv
 ```
 ------------------------------------------------------------------------------------------------
 
@@ -123,8 +132,17 @@ Optionally, you can run _dataset_join.py_ script in order to get a single and co
 
 For PC COMPONENTES - In src-Python:
 Run the following script:
+
+_# sleep_time_url - Sets the process timeout when the URL changes._
+
+_# num_scrap_chunk - Size of chunks to work._
+
+_# products_init - Starting point to start scraping products._
+
+_# name_dataset - Name for csv file._
+
 ```
-python scrap_pcc.py
+python scrap_pcc.py --sleep_time_url 0.25  --num_scrap_chunk 500 --products_init 0  --name_dataset dataset_pccomponentes.csv
 ```
 ------------------------------------------------------------------------------------------------
 
